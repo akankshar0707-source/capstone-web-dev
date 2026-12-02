@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="data science course artwork">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B6E5F"/><stop offset="1" stop-color="#2EC4A6"/></linearGradient></defs>
+<rect width="400" height="240" fill="url(#g)"/>
+<circle cx="340" cy="30" r="90" fill="#fff" opacity=".08"/><circle cx="40" cy="230" r="70" fill="#fff" opacity=".08"/>
+<g transform="translate(120 40) scale(1.6)" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 80 V50 M35 80 V30 M55 80 V58 M75 80 V20 M10 82 H90"/></g>
+</svg>
